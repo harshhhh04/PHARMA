@@ -1,0 +1,3 @@
+"""
+SalesPulse Test Suite.
+"""
